@@ -19,7 +19,9 @@ module.exports = {
     refreshExpiresIn: process.env.REFRESH_TOKEN_EXPIRES || '7d',
   },
   tmdb: {
-    apiKey: process.env.TMDB_API_KEY || '',
-    baseUrl: 'https://api.themoviedb.org/3',
+    // Boleh berupa API Key v3 (32 karakter) atau Read Access Token v4 (diawali "eyJ").
+    apiKey: (process.env.TMDB_API_KEY || '').trim(),
+    baseUrl: process.env.TMDB_BASE_URL || 'https://api.themoviedb.org/3',
+    imageBase: 'https://image.tmdb.org/t/p/w500',
   },
 };
