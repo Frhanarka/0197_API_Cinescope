@@ -11,9 +11,11 @@ app.use(express.json({ limit: '1mb' }));
 app.get('/api/health', (req, res) => success(res, { status: 'ok' }, 'CineScope API berjalan'));
 
 app.use('/api/auth', require('./routes/auth.routes'));
+app.use('/api/genres', require('./routes/genre.routes'));
+app.use('/api/movies', require('./routes/movie.routes'));
 // Modul berikutnya dipasang di sini:
-// app.use('/api/movies', ...); app.use('/api/genres', ...); app.use('/api/watchlist', ...);
-// app.use('/api/reviews', ...); app.use('/api/users', ...); app.use('/api/tmdb', ...);
+// app.use('/api/watchlist', ...); app.use('/api/reviews', ...);
+// app.use('/api/users', ...); app.use('/api/tmdb', ...);
 
 app.use(notFound);
 app.use(errorHandler);
