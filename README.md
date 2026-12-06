@@ -10,6 +10,7 @@ Database yang digunakan adalah PostgreSQL dengan layanan cloud Neon. Selain itu,
 backend dan digunakan khusus untuk kebutuhan Admin.
 
 *Catatan Progress (CineScope)
+
 25 November 2026:
 -Dokumen kebutuhan sistem atau SRS CineScope versi 0.1 selesai disusun. 
 Dokumen ini menjadi pedoman/acuan dalam proses pengembangan aplikasi, baik dari sisi backend maupun Android.
