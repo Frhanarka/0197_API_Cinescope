@@ -22,3 +22,7 @@ pengelolaan genre, integrasi TMDB, watchlist, ulasan, dan pengelolaan pengguna o
 -Pengelolaan film juga sudah mendukung pencarian, filter genre, melihat detail film, serta proses impor data dari TMDB.
 -Fitur watchlist sudah mendukung penambahan, melihat daftar, mengubah, menghapus, mencari, dan mencegah film yang sama ditambahkan lebih dari satu kali. 
 Begitu juga dengan fitur ulasan yang sudah mendukung proses pengelolaan ulasan oleh pengguna dan Admin.
+
+9 Desember 2026:
+-Melakukan pengisian katalog film CineScope dengan mengintegrasikan TMDB API. Sebanyak 30 film
+Asia dicari melalui endpoint pencarian TMDB, kemudian diimpor ke database aplikasi menggunakan endpoint import dengan autentikasi Bearer Token.
